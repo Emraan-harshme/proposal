@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be Mine? 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="step-1">
+    <div class="heart-decoration" style="top: 10%; left: 10%;">💕</div>
+    <div class="heart-decoration" style="top: 20%; right: 15%;">💖</div>
+    <div class="heart-decoration" style="bottom: 15%; left: 15%;">💗</div>
+    <div class="heart-decoration" style="bottom: 20%; right: 10%;">💝</div>
+    <div class="heart-decoration" style="top: 50%; left: 5%;">💘</div>
+    <div class="heart-decoration" style="top: 60%; right: 8%;">❤️</div>
+
+    <div class="card" id="step1">
+        <div class="corner-heart top-left">💕</div>
+        <div class="corner-heart top-right">💖</div>
+        <div class="corner-heart bottom-left">💗</div>
+        <div class="corner-heart bottom-right">💝</div>
+        <div class="cat-container"><div class="cat">🐱🌹</div></div>
+        <div class="message-text">With you, every day feels<br>like Valentine's Day.<br>Will you be mine? 💝</div>
+        <div class="button-container">
+            <button class="btn-yes" onclick="handleYes()">Yes</button>
+            <button class="btn-no" onclick="handleNo()">No</button>
+        </div>
+    </div>
+
+    <div class="card hidden" id="step2">
+        <div class="corner-heart top-left">💕</div>
+        <div class="corner-heart top-right">💖</div>
+        <div class="corner-heart bottom-left">💗</div>
+        <div class="corner-heart bottom-right">💝</div>
+        <div class="cat-container"><div class="cat">😿</div></div>
+        <div class="message-text">Are you really sure? 😢<br>just for you 💐</div>
+        <div class="button-container">
+            <button class="btn-yes" onclick="handleYes()">Yes</button>
+            <button class="btn-no" onclick="goToStep3()">No</button>
+        </div>
+    </div>
+
+    <div class="card hidden" id="step3">
+        <div class="glow-character">
+            <div class="glow-circle"></div>
+            <div class="character-emoji">🥰</div>
+        </div>
+        <div class="title-text">Hey cutiepie</div>
+        <div class="question-text">Do you even know how cute you are?</div>
+        <button class="single-button" onclick="goToStep4()">let's check 🤔😍</button>
+    </div>
+
+    <div class="card hidden" id="step4">
+        <div class="loading-container">
+            <div class="loading-text">Measuring your cuteness... 💕</div>
+            <div class="loading-percentage" id="percentage">0%</div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <button class="single-button" onclick="startLoading()" id="continueBtn">Continue →</button>
+        </div>
+    </div>
+
+    <div class="card hidden" id="step5">
+        <div class="result-emoji">😍💕✨</div>
+        <div class="result-title">100% Perfect Match!</div>
+        <div class="result-message">You're absolutely adorable!<br>Your cuteness level is off the charts! 📊💖<br><br>Now that we've scientifically proven<br>how perfect you are...<br><br><strong style="font-size: 24px; color: #ff69b4;">Will you be my Valentine? 💘</strong></div>
+        <div class="button-container" style="margin-top: 30px;">
+            <button class="btn-yes" onclick="finalYes()">Yes! 💕</button>
+            <button class="btn-no" onclick="finalNo()">Maybe... 🤔</button>
+        </div>
+    </div>
+
+    <div class="card hidden" id="step6">
+        <div class="result-emoji" style="font-size: 120px;">🎉💑💖</div>
+        <div class="result-title" style="font-size: 38px;">YESSSS! 🎊</div>
+        <div class="result-message" style="font-size: 20px;">You just made me the<br>happiest person alive! 💖✨<br><br>I can't wait to celebrate<br>this Valentine's Day with you! 🌹<br><br><span style="font-size: 50px;">💕 💑 💘 ✨ 🎊</span></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
